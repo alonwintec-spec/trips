@@ -122,6 +122,17 @@
   }
   .seatcard span b{font-family:'Rubik';font-weight:600}
   /* tappable background info */
+  /* entry ticket inside the day's timeline: tap to enlarge the code for the gate scanner */
+  .tkt{display:flex;gap:14px;align-items:center;margin-top:10px;border:1.5px solid var(--line);border-radius:14px;padding:12px;background:#fff;cursor:pointer}
+  .tkt img{flex:none;display:block;width:128px;height:128px;image-rendering:pixelated}
+  .tkt .tkt-t{min-width:0;font-size:13px;line-height:1.5;color:#3F4450;font-weight:300}
+  .tkt .tkt-t b{display:block;font-family:'Rubik';font-weight:600;font-size:14.5px;color:var(--ink)}
+  .tkt .tkt-t span{display:block}
+  .tkt .tkt-t .num{font-family:'Rubik';font-weight:500;direction:ltr;text-align:right;letter-spacing:.3px}
+  .tkt .tkt-t small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+  .tkt.zoom{flex-direction:column;align-items:center;text-align:center}
+  .tkt.zoom img{width:min(100%,300px);height:auto;aspect-ratio:1}
+  .tkt.zoom .tkt-t .num{text-align:center}
   .stop.hasbg{cursor:pointer}
   .stop.hasbg h3::after{content:' ℹ️';font-size:11px;opacity:.45}
   .stop .bg{
@@ -265,7 +276,7 @@ $LINK
       <h1>אלון וברקן ב-BAU מינכן</h1>
       <div class="dates">ראשון 10.1 – רביעי 13.1.2027 · 3 לילות</div>
     </div>
-    <button class="refreshbtn" id="refreshbtn">🔄 1.4</button>
+    <button class="refreshbtn" id="refreshbtn">🔄 1.5</button>
   </div>
   <div class="homebase">🏨 Platzl Hotel · Sparkassenstraße 10, 80331 München ·
     <a href="https://maps.google.com/?q=Platzl+Hotel+Sparkassenstra%C3%9Fe+10+M%C3%BCnchen">מפה</a> ·
@@ -364,6 +375,10 @@ $LINK
         <div class="time">09:30</div>
         <h3>🏗️ BAU נפתחת</h3>
         <div class="desc">הסבב הראשון: <b>חלונות, דלתות, הזזה ומערכות זכוכית</b>. מתחילים מהספקים שלנו ומהמציגים החדשים בתחום. את מפת האולמות כדאי להוריד לטלפון מראש, ואת רשימת הספקים יש בטאב «משימות».</div>
+        <div class="tkt">
+          <img src="bau-ticket-1.png" alt="קוד הכניסה ל-BAU של אלון, כרטיס 1 מתוך 2" width="128" height="128">
+          <div class="tkt-t"><b>🎟️ הכרטיס של אלון להיום</b><span>Alon Bar-On · WINTEC · מבקר</span><span class="num">0002730402272351</span><small>כרטיס יומי 1 מתוך 2 · נסרק בכניסה וביציאה · לחיצה מגדילה את הקוד, ולהגביר בהירות מסך</small></div>
+        </div>
         <div class="bg">📖 BAU היא תערוכת הבנייה, האדריכלות והחומרים הגדולה בעולם. היא מתקיימת אחת לשנתיים, בכ-20 אולמות בשטח של כ-200 אלף מ״ר.</div>
         <a class="maplink" href="https://bau-muenchen.com/en/trade-fair/plan-your-visit/opening-hours">שעות ומידע למבקרים</a>
       </div>
@@ -408,6 +423,10 @@ $LINK
         <div class="time">09:30</div>
         <h3>🤝 פגישות וסבב שני</h3>
         <div class="desc">פגישות שנקבעו מראש עם ספקים, וחזרה לדוכנים ששווה לראות שוב. גם אולמות שלא הגענו אליהם: חומרי גמר, הצללה, פרזול ובית חכם.</div>
+        <div class="tkt">
+          <img src="bau-ticket-2.png" alt="קוד הכניסה ל-BAU של אלון, כרטיס 2 מתוך 2" width="128" height="128">
+          <div class="tkt-t"><b>🎟️ הכרטיס של אלון להיום</b><span>Alon Bar-On · WINTEC · מבקר</span><span class="num">0002760402272341</span><small>כרטיס יומי 2 מתוך 2 · נסרק בכניסה וביציאה · לחיצה מגדילה את הקוד, ולהגביר בהירות מסך</small></div>
+        </div>
       </div>
       <div class="stop">
         <div class="time">~17:30</div>
@@ -548,7 +567,7 @@ $LINK
       <div class="tkrow"><span class="tk">✅</span><div><b>טיסות אלון · אל על</b><small>א׳ 10.1 LY351 תל אביב 17:10 ← מינכן 20:25 · ד׳ 13.1 LY354 מינכן 10:55 ← תל אביב 15:40 · מושב 35H בשתיהן · מזוודה אחת · El Al Protect · מספר ההזמנה במייל</small></div></div>
       <div class="tkrow"><span class="tk">⏳</span><div><b>טיסות ברקן</b><small>הוזמנו בנפרד. האישור עוד לא הועבר אלינו, ומחכים לו בשביל מספר ההזמנה והמושב</small></div></div>
       <div class="tkrow"><span class="tk">✅</span><div><b>Platzl Hotel · 10–13.1 (3 לילות)</b><small>2 חדרי Classic Queen, ארוחת בוקר כלולה · ‎€2,742 לשני החדרים, משלמים בצ׳ק-אין · צ׳ק-אין מ-15:00, צ׳ק-אאוט עד 12:00 · <b>ביטול חינם עד 08.01.2027</b>, אחר כך 90% · מספר ההזמנה במייל</small></div></div>
-      <div class="tkrow"><span class="tk">✅</span><div><b>כרטיסי כניסה ל-BAU · אלון</b><small>2 כרטיסים יומיים (שוברים מ-VITROCSA), הופקו ב-14.12 · אחד לכל יום בתערוכה · כוללים תחבורה ציבורית (MVV, אזורים M–6) ביום הביקור, עם תעודה מזהה · הכרטיסים עצמם במייל וביומן הפרטי</small></div></div>
+      <div class="tkrow"><span class="tk">✅</span><div><b>כרטיסי כניסה ל-BAU · אלון</b><small>2 כרטיסים יומיים (שוברים מ-VITROCSA), הופקו ב-14.12 · אחד לכל יום בתערוכה · כוללים תחבורה ציבורית (MVV, אזורים M–6) ביום הביקור, עם תעודה מזהה · הכרטיסים עצמם בטאב «מסלול», בימים 11.1 ו-12.1</small></div></div>
       <div class="tkrow"><span class="tk">⏳</span><div><b>כרטיס כניסה ל-BAU · ברקן</b><small>עוד לא אצלנו</small></div></div>
     </div>
 
@@ -606,7 +625,7 @@ $LINK
   </main>
 </div>
 
-<footer>נבנה עם קלוד · אוקטובר 2026 · נסיעה טובה! ✈️ · גרסה 1.4</footer>
+<footer>נבנה עם קלוד · אוקטובר 2026 · נסיעה טובה! ✈️ · גרסה 1.5</footer>
 
 <button class="backhome" id="backhome">🗓 חזרה למסלול</button>
 
@@ -654,11 +673,13 @@ document.querySelectorAll('.stop').forEach(s=>{
   if(s.querySelector('.bg')){
     s.classList.add('hasbg');
     s.addEventListener('click',e=>{
-      if(e.target.closest('a')||e.target.closest('button'))return;
+      if(e.target.closest('a')||e.target.closest('button')||e.target.closest('.tkt'))return;
       s.classList.toggle('open');
     });
   }
 });
+// ---- entry tickets: tap to enlarge the code ----
+document.querySelectorAll('.tkt').forEach(t=>t.addEventListener('click',()=>t.classList.toggle('zoom')));
 // ---- checklist with graceful persistence ----
 const store = {
   get(k){ try{ return localStorage.getItem('muc27_'+k)==='1'; }catch(e){ return !!this._m&&this._m[k]; } },

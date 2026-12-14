@@ -1,11 +1,11 @@
 // munich-bau-2027 service worker — offline shell + map tiles
-const SHELL_CACHE = 'muc-shell-v5';
+const SHELL_CACHE = 'muc-shell-v6';
 const TILE_CACHE = 'muc-tiles-v1';
 const ASSET_CACHE = 'muc-assets-v1';
 
 self.addEventListener('install', e => {
   e.waitUntil(
-    caches.open(SHELL_CACHE).then(c => c.addAll(['./', './index.html', './apple-touch-icon.png'])).then(() => self.skipWaiting())
+    caches.open(SHELL_CACHE).then(c => c.addAll(['./', './index.html', './apple-touch-icon.png', './bau-ticket-1.png', './bau-ticket-2.png'])).then(() => self.skipWaiting())
   );
 });
 
